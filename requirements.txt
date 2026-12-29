@@ -1,0 +1,5 @@
+# Python 3.9 to 3.11. MediaPipe also installs OpenCV (opencv-contrib-python).
+# MediaPipe is pinned: this tool uses its older "solutions" Face Mesh API.
+mediapipe==0.10.21
+pylsl==1.17.6
+numpy

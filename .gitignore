@@ -1,0 +1,12 @@
+# recordings show faces: never commit them
+recordings/
+*.csv
+*.mp4
+*.avi
+*.xdf
+
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
